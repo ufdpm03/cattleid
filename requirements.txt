@@ -1,0 +1,9 @@
+streamlit
+pillow
+numpy
+pandas
+openpyxl
+# optional but recommended for better matching:
+torch
+torchvision
+imagehash
